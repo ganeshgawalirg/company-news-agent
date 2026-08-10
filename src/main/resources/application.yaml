@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: agentic-ai-assistant
+
+agent:
+  model: gemini-3.5-flash

@@ -1,0 +1,47 @@
+{
+  "company_name": "Infosys",
+  "articles_found": 3,
+  "loops_executed": 1,
+  "articles": [
+    {
+      "title": "Infosys signs 10-year agreement with Crocs, to modernise global operations [2.3.2]",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/infosys-signs-10-year-agreement-with-crocs-to-modernise-global-operations/articleshow/112396117.cms",
+      "published_date": "2026-08-09",
+      "summary": "Infosys has secured a ten-year strategic agreement with global casual footwear leader Crocs, Inc., in a digital transformation deal reportedly valued at over $200 million. Under this long-term collaboration, Infosys will deploy its AI-first platforms and advanced automation solutions to modernize Crocs' core IT systems and global business operations. The initiative is designed to unify enterprise data across more than 85 countries, dismantle operational silos, optimize supply chain coordination, and lower costs while establishing a resilient digital backbone.",
+      "verifier_status": "accepted",
+      "verifier_reason": "The article reports a highly credible, major 10-year contract win with Crocs valued at over $200 million, providing strong long-term revenue visibility for Infosys.",
+      "credibility": "high",
+      "company_sentiment": "Positive",
+      "investor_sentiment": "Positive",
+      "investor_opportunity_classification": "pursue"
+    },
+    {
+      "title": "Infosys and Mets\u00e4 Group Expand Strategic Collaboration to Drive AI-led IT Transformation",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/infosys-and-metsa-group-expand-strategic-collaboration-to-drive-ai-led-it-transformation-302214959.html",
+      "published_date": "2026-08-05",
+      "summary": "Infosys announced a significant, multi-year expansion of its strategic partnership with Mets\u00e4 Group, a globally operating Finnish forest industry company. Infosys will manage Mets\u00e4's global application portfolio, cloud operations, workplace support, and mill-site IT/OT interfaces to streamline IT sourcing. The transformation will heavily leverage the Infosys Topaz Fabric agentic services suite to embed intelligent, automated processes across Mets\u00e4's IT operations, accelerating incident resolution and securing operational cost savings.",
+      "verifier_status": "accepted",
+      "verifier_reason": "This is an official press release announcing a significant, multi-year expansion of a strategic IT and AI contract with Mets\u00e4 Group, which represents material revenue potential.",
+      "credibility": "high",
+      "company_sentiment": "Positive",
+      "investor_sentiment": "Positive",
+      "investor_opportunity_classification": "monitor"
+    },
+    {
+      "title": "Infosys Q1 results 2026 Highlights: Cons net profit rises 12% to \u20b97,769 crore, guidance revised; new CEO announced",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/infosys-q1-results-2026-highlights-cons-net-profit-rises-12-to-rs-7-769-crore-guidance-revised-new-ceo-announced-11721731114512.html",
+      "published_date": "2026-07-23",
+      "summary": "For the first quarter of FY27, Infosys reported solid financial performance with revenue rising 14% year-on-year to \u20b948,211 crore and consolidated net profit increasing 12.2% to \u20b97,769 crore, supported by $3.6 billion in large deal wins and expanding AI-led services (which contributed 8.2% of revenues). However, due to ongoing macroeconomic headwinds, weak volume growth, and a client-specific program termination, the company trimmed the upper end of its full-year constant currency revenue growth outlook to a tighter 1.5%\u20133.0%.",
+      "verifier_status": "accepted",
+      "verifier_reason": "Highly credible quarterly earnings report and leadership update from a major financial news source, detailing solid revenue growth alongside revised guidance.",
+      "credibility": "high",
+      "company_sentiment": "Neutral",
+      "investor_sentiment": "Neutral",
+      "investor_opportunity_classification": "monitor"
+    }
+  ],
+  "overall_insight": "Infosys is strengthening its market position through massive, AI-driven enterprise contracts, highlighted by a ten-year, $200 million deal with Crocs and an expanded partnership with Metsa Group using its Topaz agentic AI suite. While solid Q1 FY27 results\u2014including a 12.2% profit increase and $3.6 billion in large deals\u2014underscore strong immediate demand, the downwardly revised full-year revenue guidance of 1.5%-3.0% signals macroeconomic headwinds and client-specific risks. For investors and private equity, this dichotomy suggests steady near-term cash flows but limited high-growth upside, emphasizing strategic risks in valuation. Meanwhile, business development teams and strategic acquirers should capitalize on the expanding demand for AI integration, targeting partnerships as IT giants increasingly prioritize automated, cost-saving operational technologies."
+}

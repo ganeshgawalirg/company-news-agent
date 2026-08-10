@@ -1,0 +1,47 @@
+{
+  "company_name": "Zoho",
+  "articles_found": 3,
+  "loops_executed": 1,
+  "articles": [
+    {
+      "title": "Zoho debuts Made-in-India server 'Nathu La' to enable AI inference, reduce data centre costs",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-debuts-made-in-india-server-nathu-la-ai-inference-data-centre-costs-9383610/",
+      "published_date": "2026-06-10",
+      "summary": "Zoho launched 'Nathu La,' its first designed-in-house server platform built in Nagpur in collaboration with Intel using Xeon 6 processors. The move signals Zoho's transition to fully owning its hardware-software stack, allowing it to reduce AI inference and data center operational costs. The server delivers comparable performance to traditional setups with 12-18% lower power consumption and 20-30% lower TCO.",
+      "verifier_status": "accepted",
+      "verifier_reason": "The article is from a highly credible mainstream news source and reports on Zoho's strategic shift to proprietary server hardware, which could significantly lower operational costs and improve AI processing efficiency.",
+      "credibility": "high",
+      "company_sentiment": "Positive",
+      "investor_sentiment": "Positive",
+      "investor_opportunity_classification": "pursue"
+    },
+    {
+      "title": "Zoho invests \u20b970 cr in ONDC to boost digital commerce network for MSMEs",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/zoho-invests-70-cr-in-ondc-to-boost-digital-commerce-network-for-msmes-126051300624_1.html",
+      "published_date": "2026-05-13",
+      "summary": "Software-as-a-service major Zoho Corporation invested \u20b970 crore in India's government-backed Open Network for Digital Commerce (ONDC). This investment aligns with Zoho's philosophy of building sovereign technology and making digital commerce more accessible for MSMEs. Zoho is already integrated with ONDC through its Vikra seller app, Zoho ERP, Zoho Books, and Zoho Commerce.",
+      "verifier_status": "accepted",
+      "verifier_reason": "The article from a highly credible financial news source details a significant strategic investment by Zoho in India's ONDC, strengthening its market positioning and integration within the MSME ecosystem.",
+      "credibility": "high",
+      "company_sentiment": "Positive",
+      "investor_sentiment": "Positive",
+      "investor_opportunity_classification": "pursue"
+    },
+    {
+      "title": "Zoho Corporation Surpasses One Million Customers on its 30th Anniversary",
+      "source": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20260218731057/en/Zoho-Corporation-Surpasses-One-Million-Customers",
+      "published_date": "2026-02-18",
+      "summary": "On its 30th anniversary, Zoho Corporation announced it has surpassed one million paying customers and 150 million users globally. This milestone follows a strong fiscal year 2025, which saw 32% year-on-year customer growth and 20% revenue growth. Sridhar Vembu, Co-founder and Chief Scientist, emphasized Zoho's unique bootstrapped, private, and fully in-house model as its core differentiator.",
+      "verifier_status": "accepted",
+      "verifier_reason": "The article provides valuable financial and growth milestones, including 20% revenue growth for a major private company, sourced from a highly credible corporate news wire.",
+      "credibility": "high",
+      "company_sentiment": "Positive",
+      "investor_sentiment": "Positive",
+      "investor_opportunity_classification": "monitor"
+    }
+  ],
+  "overall_insight": "Zoho's transition to a proprietary hardware-software stack via its 'Nathu La' servers reduces AI TCO by 20-30%, posing a severe margin threat to traditional SaaS rivals. Simultaneously, its \u20b970 crore investment in ONDC deepens its lock on the MSME market, creating immediate partnership windows for digital commerce and fintech BD teams. While Zoho\u2019s bootstrapped, private model deprives PE and VC firms of direct equity investment opportunities, its 20% revenue growth highlights a formidable market force. Investors must brace for Zoho\u2019s sovereign tech strategy to squeeze the margins of public cloud-dependent competitors. Ultimately, strategic players must integrate with Zoho\u2019s expanding ecosystem now before its vertical infrastructure ownership drives competitor customer acquisition costs to unsustainable levels."
+}
